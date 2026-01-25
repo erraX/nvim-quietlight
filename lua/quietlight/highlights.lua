@@ -437,11 +437,11 @@ function M.setup(colors)
 		BufferLineDevIconDefault = { fg = colors.purple, bg = colors.bg_alt },
 		BufferLineDevIconDefaultVisible = { fg = colors.purple, bg = colors.bg_alt },
 		BufferLineDevIconDefaultSelected = { fg = colors.purple, bg = colors.bg, bold = true },
-		BufferLineDevIconDefaultInactive = { fg = colors.fg_comment, bg = colors.bg_alt },
+		BufferLineDevIconDefaultInactive = { fg = colors.bg_alt, bg = colors.bg_alt },
 		BufferLineDevIcon = { fg = colors.purple, bg = colors.bg_alt },
 		BufferLineDevIconVisible = { fg = colors.purple, bg = colors.bg_alt },
 		BufferLineDevIconSelected = { fg = colors.purple, bg = colors.bg, bold = true },
-		BufferLineDevIconInactive = { fg = colors.fg_comment, bg = colors.bg_alt },
+		BufferLineDevIconInactive = { fg = colors.bg_alt, bg = colors.bg_alt },
 
 		-- Plugin: lazy.nvim
 		LazyButton = { fg = colors.fg, bg = colors.bg_alt },
