@@ -420,7 +420,7 @@ function M.setup(colors)
 		BufferLineBufferSelected = { fg = colors.fg, bg = colors.bg, bold = true },
 		BufferLineTab = { fg = colors.fg_comment, bg = colors.bg_alt },
 		BufferLineTabSelected = { fg = colors.purple, bg = colors.bg },
-		BufferLineTabClose = { guifg = colors.error, guibg = colors.error_bg },
+		BufferLineTabClose = { fg = colors.error, bg = colors.error_bg },
 		BufferLineIndicatorSelected = { fg = colors.purple },
 		BufferLineSeparator = { fg = colors.bg_alt, bg = colors.bg_alt },
 		BufferLineSeparatorVisible = { fg = colors.bg_alt, bg = colors.bg_alt },
