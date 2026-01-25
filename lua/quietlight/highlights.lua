@@ -396,7 +396,7 @@ function M.setup(colors)
 		IndentBlanklineChar = { fg = colors.fg_whitespace },
 		IndentBlanklineContextChar = { fg = colors.purple },
 		IndentBlanklineSpaceChar = { fg = colors.fg_whitespace },
-		IblIndent = { fg = colors.fg_whitespace },
+		IblIndent = { fg = colors.bg_header },
 		IblScope = { fg = colors.purple },
 
 		-- Plugin: which-key
